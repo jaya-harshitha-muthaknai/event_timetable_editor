@@ -1,0 +1,157 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+}
+
+/* Dashboard layout */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar styling */
+.sidebar {
+    width: 200px;
+    background-color: #343a40;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.sidebar .username {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Sidebar buttons */
+.sidebar-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.sidebar-btn:hover {
+    opacity: 0.9;
+}
+
+/* Delete Account button - red */
+.sidebar .btn-danger {
+    background-color: #dc3545;
+}
+
+.sidebar .btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* Logout button - gray */
+.sidebar .btn-secondary {
+    background-color: #6c757d;
+}
+
+.sidebar .btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Row for cards */
+.row {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Card styling */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Card title */
+.card-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333333;
+}
+
+/* Buttons inside cards - Uniform size */
+.btn {
+    display: inline-block;
+    width: 120px;  /* same width for all */
+    padding: 8px 0; /* fixed button height */
+    font-size: 13px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    margin: 5px;
+}
+
+/* Add Event button - green */
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+/* View Event button - blue */
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+}
+
+/* Responsive for mobile */
+@media screen and (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 20px;
+    }
+    .row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .card {
+        width: 90%;
+    }
+}

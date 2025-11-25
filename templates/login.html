@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='for_login.css') }}">
+</head>
+<body>
+    <div>
+        <form method="post" action="{{url_for('login')}}">
+            <label> Full Name</label>
+            <input type="text" name='uname'placeholder="your name="><br><br>
+
+            <label>Password</label>
+            <input type="password" name='upassword'placeholder="eg:12345">
+
+            <button type="submit">submit</button>
+        </form>
+    </div>
+</body>
+</html>

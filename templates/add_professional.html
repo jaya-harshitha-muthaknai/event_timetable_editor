@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='add_pro.css') }}">
+</head>
+<body>
+    <form method="post" action="{{url_for('professional_event')}}">
+        <label> professional</label>
+
+        <label>event name</label>
+        <input type="text" name='ename'><br><br>
+
+        <label>date</label>
+        <input type="date" name='edate'><br><br>
+
+        <label>oraganization / Company Name</label>
+        <input type="text" name='eoname'><br><br>
+
+        <label>email</label>
+        <input type="text" name='eemail'><br><br>
+
+        <button class="btn" type="submit">Save Event</button>
+    </form>
+</body>
+</html>

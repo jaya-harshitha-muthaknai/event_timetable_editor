@@ -1,0 +1,74 @@
+/* Full screen gradient background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f3c88, #4facfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Stylish Glass Form Card */
+form {
+    background: rgba(255, 255, 255, 0.18);
+    width: 450px;
+    padding: 40px 35px;
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Labels */
+form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Input fields */
+form input {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.90);
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s;
+}
+
+form input:focus {
+    box-shadow: 0 0 10px #ffffff;
+}
+
+/* Submit Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    transition: 0.25s;
+    color: #000;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    opacity: 0.95;
+}
+
+/* Smooth Appearance Animation */
+@keyframes fadeIn {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

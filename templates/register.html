@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='for_register.css') }}">
+</head>
+<body>
+    <div>
+        <form method="post" action="{{url_for('register')}}">
+            <label> Full Name</label>
+            <input type="text" name='uname'placeholder="enter your name"><br><br>
+
+            <label>Password</label>
+            <input type="password" name='upassword'placeholder="enter password">
+
+            <label>email</label>
+            <input type="text" name='uemail'placeholder="eg:your mail">
+
+            <button>submit</button>
+        </form>
+    </div>
+</body>
+</html>
